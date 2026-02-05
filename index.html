@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Task no 06</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #222;
+      }
+      .main {
+        padding: 60px 20px;
+        background: rgb(70, 153, 217);
+        text-align: center;
+        color: white;
+      }
+      .title {
+        margin-bottom: 20px;
+      }
+      .cards {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+      }
+
+      .card {
+        display: flex;
+        align-items: flex-start;
+        gap: 20px;
+        background: white;
+        color: gray;
+        width: 380px;
+        padding: 30px;
+        border-radius: 5px;
+        text-align: left;
+      }
+
+      .card img {
+        width: 60px;
+        margin-bottom: 20px;
+      }
+
+      .card h3 {
+        margin-bottom: 10px;
+        color: rgb(75, 72, 72);
+      }
+
+      .card p {
+        font-size: 14px;
+        line-height: 1.6;
+        color: gray;
+      }
+      .bottom {
+        margin-top: 80px;
+      }
+
+      .bottom h2 {
+        margin-bottom: 25px;
+      }
+      button {
+        padding: 14px 35px;
+        background: green;
+        border: none;
+        border-radius: 30px;
+        color: white;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #27ae60;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="main">
+      <h1 class="title">Rule The Exchange</h1>
+
+      <div class="cards">
+        <div class="card">
+          <img src="./book.avif" alt="Knowledge Base" />
+          <div>
+            <h3>Knowledge Base</h3>
+            <p>
+              Sharpen up your trading know-how with our comprehensive Knowledge
+              Base containing helpful instructions and tutorials.
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="./book.avif" alt="Support" />
+          <div>
+            <h3>24/7 Support</h3>
+            <p>
+              We're here for you when you need us with 24/7 support via both
+              live chat and help desk.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom">
+        <h2>You'll wonder how you ever<br />lived without us</h2>
+        <button>Get Started for Free</button>
+      </div>
+    </section>
+  </body>
+</html>
